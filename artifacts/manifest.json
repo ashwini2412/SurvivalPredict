@@ -1,0 +1,53 @@
+{
+  "random_state": 42,
+  "test_size": 0.2,
+  "n_train_rows": 712,
+  "n_test_rows": 179,
+  "n_features": 13,
+  "feature_names": [
+    "Age_Imputed",
+    "Fare_Log",
+    "Pclass",
+    "HasCabin",
+    "Sex_male",
+    "Embarked_Q",
+    "Embarked_S",
+    "Title_Miss",
+    "Title_Mr",
+    "Title_Mrs",
+    "Title_Rare",
+    "FamilyGroup_Large",
+    "FamilyGroup_Small"
+  ],
+  "target": "Survived",
+  "train_survival_rate": 0.3834,
+  "test_survival_rate": 0.3855,
+  "majority_class_accuracy_test": 0.6145,
+  "raw_feature_columns": [
+    "Age",
+    "Fare",
+    "Pclass",
+    "HasCabin",
+    "Sex",
+    "Embarked",
+    "Title",
+    "FamilyGroup"
+  ],
+  "numeric_columns_scaled": [
+    "Age_Imputed",
+    "Fare_Log",
+    "Pclass"
+  ],
+  "columns_not_scaled": [
+    "HasCabin",
+    "Sex_male",
+    "Embarked_Q",
+    "Embarked_S",
+    "Title_Miss",
+    "Title_Mr",
+    "Title_Mrs",
+    "Title_Rare",
+    "FamilyGroup_Large",
+    "FamilyGroup_Small"
+  ]
+}

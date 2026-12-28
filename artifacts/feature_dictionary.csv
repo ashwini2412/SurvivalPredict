@@ -1,0 +1,14 @@
+model_column,source_feature,dtype,transformation
+Age_Imputed,"Age (raw, imputed in-pipeline)",float,"hierarchical group median imputation, then standardised"
+Fare_Log,Fare (log1p),float,"log1p, then standardised"
+Pclass,Pclass (ordinal),float,standardised
+HasCabin,HasCabin (flag),float,pass-through 0/1 flag
+Sex_male,Sex (one-hot),float,"one-hot, reference level dropped"
+Embarked_Q,Embarked (one-hot),float,"one-hot, reference level dropped"
+Embarked_S,Embarked (one-hot),float,"one-hot, reference level dropped"
+Title_Miss,Title (one-hot),float,"one-hot, reference level dropped"
+Title_Mr,Title (one-hot),float,"one-hot, reference level dropped"
+Title_Mrs,Title (one-hot),float,"one-hot, reference level dropped"
+Title_Rare,Title (one-hot),float,"one-hot, reference level dropped"
+FamilyGroup_Large,FamilyGroup (one-hot),float,"one-hot, reference level dropped"
+FamilyGroup_Small,FamilyGroup (one-hot),float,"one-hot, reference level dropped"
